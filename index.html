@@ -1,323 +1,247 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="description" content="Sean Gunda — Software Engineering student and web developer. Explore selected software and web development projects.">
-  <meta name="author" content="Sean Gunda">
-  <title>Sean Gunda — Software Engineering</title>
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="style.css">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Sean Gunda – Backend developer and photographer</title>
+<meta name="description" content="Sean Gunda is a software engineering student and backend developer who also takes photographs. Projects, experience and photography.">
+<meta name="theme-color" content="#0b1220">
+<link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600&family=Inter:wght@400;500;600&display=swap">
+<link rel="stylesheet" href="style.css">
 </head>
 <body>
-  <div class="cursor"></div>
-  <div class="progress"></div>
+<a class="skip" href="#work">Skip to work</a>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <symbol id="vf" viewBox="0 0 64 64"><g fill="none" stroke="currentColor" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"><path d="M12 24V12H24"></path><path d="M40 12H52V24"></path><path d="M52 40V52H40"></path><path d="M24 52H12V40"></path></g><circle cx="32" cy="32" r="6" fill="#f2a65a"></circle></symbol>
+</svg>
 
-  <header class="header">
-    <a href="#home" class="brand">SG<span>.</span></a>
-    <nav class="nav" aria-label="Main navigation">
-      <a class="active" href="#home">Home</a>
-      <a href="#about">About</a>
-      <a href="#background">Background</a>
+<header class="top">
+  <div class="wrap">
+    <a class="brand" href="#top"><svg aria-hidden="true"><use href="#vf"></use></svg>Sean Gunda</a>
+    <nav class="nav" aria-label="Main">
+      <a href="#work">Work</a>
+      <a href="#experience">Experience</a>
       <a href="#skills">Skills</a>
-      <a href="#projects">Portfolio</a>
-      <a href="#contact">Contact</a>
+      <a href="#photography">Photography</a>
+      <a class="keep" href="#contact">Contact</a>
     </nav>
-    <a class="header-link" href="#contact">Let's talk <span>↗</span></a>
-    <button class="menu" aria-label="Open menu" aria-expanded="false">MENU</button>
-  </header>
+  </div>
+</header>
 
-  <main>
-    <section id="home" class="hero panel">
-      <div class="hero-meta mono">
-        <span>03 / 2026</span>
-        <span>SOFTWARE ENGINEERING</span>
-      </div>
-
-      <div class="hero-content">
-        <p class="kicker reveal">HELLO, I'M</p>
-        <h1 class="reveal">SEAN<br><em>GUNDA</em></h1>
-        <div class="hero-bottom reveal">
-          <p>SOFTWARE ENGINEERING STUDENT<br>&amp; ASPIRING WEB DEVELOPER</p>
-          <p class="hero-intro">I build practical software and digital experiences with a focus on clean interfaces, useful functionality and continuous learning.</p>
+<main id="top">
+  <section class="hero">
+    <div class="wrap">
+      <div>
+        <span class="pill"><i></i>Open to internships</span>
+        <h1>Backend developer and <em>photographer.</em></h1>
+        <p class="lede">I'm a software engineering student who builds reliable backend systems and takes photographs. Right now I'm on an industrial attachment as a backend developer at Worketech.</p>
+        <div class="cta">
+          <a class="btn primary" href="#work">View work</a>
+          <a class="btn ghost" href="https://obsoletekaz.github.io/photography/" target="_blank" rel="noopener">See photography ↗</a>
         </div>
       </div>
+      <div class="photo">
+        <img src="assets/photos/hero.jpg" alt="A tree in silhouette against a golden-hour sky" width="1500" height="2000" fetchpriority="high">
+        <i class="c tl"></i><i class="c tr"></i><i class="c bl"></i><i class="c br"></i>
+      </div>
+    </div>
+  </section>
 
-      <a class="scroll-note mono" href="#about">SCROLL TO EXPLORE <span>↓</span></a>
-      <div class="hero-mark">+</div>
-    </section>
+  <section id="work">
+    <div class="wrap">
+      <h2>Selected work</h2>
+      <p class="sub">Backend systems, web, mobile and embedded projects, from team and academic work to things I built for myself.</p>
+      <div class="cards">
 
-    <section id="about" class="section panel">
-      <div class="section-index mono">01 / ABOUT</div>
-      <div class="section-grid">
-        <div class="section-title">
-          <p class="kicker">A LITTLE ABOUT ME</p>
-          <h2>CURIOUS.<br>CREATIVE.<br><em>BUILDING.</em></h2>
-        </div>
-        <div class="section-copy">
-          <p class="large">I'm a Software Engineering student who enjoys turning ideas and problems into working digital solutions.</p>
-          <p>My work spans web development, application development, databases and UI/UX. I like understanding how things work, experimenting with new technologies and improving projects through iteration.</p>
-          <p>I'm currently looking for opportunities where I can contribute to real projects, learn from experienced teams and grow as a developer.</p>
-          <div class="facts">
-            <div><span class="mono">01</span><strong>SOFTWARE<br>ENGINEERING</strong></div>
-            <div><span class="mono">02</span><strong>WEB<br>DEVELOPMENT</strong></div>
-            <div><span class="mono">03</span><strong>APP<br>DEVELOPMENT</strong></div>
+        <article class="card">
+          <div class="shot tile"><span>NestJS · PostgreSQL</span></div>
+          <div class="body">
+            <p class="kind">Backend · Industrial attachment</p>
+            <h3>Multi-tenant platform backend</h3>
+            <p class="d">Backend services for a multi-tenant web platform: authentication and sessions, role-based access, audit logging, scheduled jobs and database-level data isolation, delivered across two sprints with end-to-end tests and CI.</p>
+            <ul class="tags"><li>NestJS</li><li>PostgreSQL</li><li>Docker</li><li>CI</li></ul>
+            <p class="role">Under NDA, so no code or screenshots. Happy to talk about it in general terms.</p>
+          </div>
+        </article>
+
+        <article class="card">
+          <div class="shot"><img src="assets/photo-grid.jpg" alt="Photography site, gallery grid" loading="lazy" width="900" height="506"></div>
+          <div class="body">
+            <p class="kind">Web · Personal project</p>
+            <h3>Photography gallery</h3>
+            <p class="d">A dark, photo-first gallery with a masonry grid that keeps every photo's proportions, and a full-screen viewer whose corner mark adapts to the colour of the image behind it.</p>
+            <ul class="tags"><li>HTML</li><li>CSS</li><li>JavaScript</li></ul>
+            <p class="role"><b>My contribution</b> — Concept, design direction, photo editing and deployment. Built with AI-assisted development.</p>
+            <p class="links"><a href="https://obsoletekaz.github.io/photography/" target="_blank" rel="noopener">View site ↗</a></p>
+          </div>
+        </article>
+
+        <article class="card">
+          <div class="shot"><img src="assets/spa-home.png" alt="You're Not Alone site, home page" loading="lazy" width="1200" height="510"></div>
+          <div class="body">
+            <p class="kind">Web · Personal project</p>
+            <h3>You're Not Alone</h3>
+            <p class="d">A multi-page mental-health awareness site built for Suicide Prevention Awareness Month, covering the signs to look for, what to do if it's you, how to help someone else, and crisis lines by country.</p>
+            <ul class="tags"><li>HTML</li><li>CSS</li><li>JavaScript</li></ul>
+            <p class="role"><b>My contribution</b> — Independent design, content and development across all pages.</p>
+            <p class="links"><a href="https://obsoletekaz.github.io/spa.github.io/" target="_blank" rel="noopener">View site ↗</a></p>
+          </div>
+        </article>
+
+        <article class="card">
+          <div class="shot"><img src="assets/mhm-web-home.jpg" alt="Mental Health Malawi website, home page" loading="lazy" width="1912" height="875"></div>
+          <div class="body">
+            <p class="kind">Web · Academic project</p>
+            <h3>Mental Health Awareness website</h3>
+            <p class="d">A full-stack responsive website built ahead of the mobile app, covering mental-health awareness content, self-assessments and user accounts.</p>
+            <ul class="tags"><li>HTML</li><li>CSS</li><li>PHP</li><li>MySQL</li></ul>
+            <p class="role"><b>My contribution</b> — Front-end interface, PHP backend and database integration for content and accounts.</p>
+          </div>
+        </article>
+
+        <article class="card">
+          <div class="shot tile"><span>Flutter · Firebase</span></div>
+          <div class="body">
+            <p class="kind">Mobile · Academic project</p>
+            <h3>Mental Health Malawi</h3>
+            <p class="d">A digital health application concept designed to make mental-health information and services easier to access.</p>
+            <ul class="tags"><li>Flutter</li><li>Firebase</li><li>Figma</li></ul>
+            <p class="role"><b>My contribution</b> — UI implementation, application development and Firebase integration.</p>
+          </div>
+        </article>
+
+        <article class="card">
+          <div class="shot tile"><span>Kotlin · Jetpack Compose</span></div>
+          <div class="body">
+            <p class="kind">Mobile · Team project</p>
+            <h3>Kinetic</h3>
+            <p class="d">A software-only smart health and fitness app that handles workout tracking, nutrition logging and goal setting entirely on-device, with no wearables or cloud required.</p>
+            <ul class="tags"><li>Kotlin</li><li>Jetpack Compose</li><li>Room</li><li>MVC</li></ul>
+            <p class="role"><b>My contribution</b> — Owned Goals and Recommendations: goal creation and tracking, the recommendation engine, daily challenges and achievement milestones, on a 5-person team.</p>
+            <p class="links"><a href="https://github.com/carlxx0405/Kinetic" target="_blank" rel="noopener">View code ↗</a></p>
+          </div>
+        </article>
+
+        <article class="card">
+          <div class="shot tile"><span>Java · JavaFX · MySQL</span></div>
+          <div class="body">
+            <p class="kind">Desktop application</p>
+            <h3>JobAid</h3>
+            <p class="d">A JavaFX job discovery and management application with database-backed functionality and job-data processing.</p>
+            <ul class="tags"><li>Java</li><li>JavaFX</li><li>MySQL</li><li>jsoup</li></ul>
+            <p class="role"><b>My contribution</b> — UI, application logic, job-data processing and database integration.</p>
+            <p class="links"><a href="https://github.com/ObsoleteKaz/JobAid" target="_blank" rel="noopener">View code ↗</a></p>
+          </div>
+        </article>
+
+        <article class="card">
+          <div class="shot tile"><span>Arduino · C++</span></div>
+          <div class="body">
+            <p class="kind">Embedded systems</p>
+            <h3>Water Level Monitor</h3>
+            <p class="d">An Arduino-based project that senses and reports water levels, a first step into hardware and software integration outside of app development.</p>
+            <ul class="tags"><li>Arduino</li><li>C++</li><li>Embedded</li></ul>
+            <p class="role"><b>My contribution</b> — Sensor circuit and firmware logic for level detection and readout.</p>
+            <p class="links"><a href="https://github.com/ObsoleteKaz/WaterlevelMonitor" target="_blank" rel="noopener">View code ↗</a></p>
+          </div>
+        </article>
+
+      </div>
+    </div>
+  </section>
+
+  <section id="experience" style="background:var(--panel)">
+    <div class="wrap">
+      <h2>Experience and education</h2>
+      <div class="jobs">
+        <div class="job">
+          <p class="when">Sep 2026 – present</p>
+          <div>
+            <h3>Backend Developer, Industrial Attachment</h3>
+            <p class="org">Worketech Limited</p>
+            <ul>
+              <li>Designed and built backend services for a multi-tenant web platform using NestJS and PostgreSQL, with row-level security keeping each organisation's data isolated.</li>
+              <li>Implemented authentication and session handling, role-based access control and audit logging, and piloted a move to an external identity provider behind feature flags.</li>
+              <li>Built scheduled background jobs and an event outbox for time-based workflows such as activations, transitions and notification emails.</li>
+              <li>Wrote end-to-end and isolation test suites, set up a CI workflow, and produced API documentation and an API testing collection.</li>
+            </ul>
           </div>
         </div>
-      </div>
-    </section>
-
-    <section id="background" class="section panel background-panel">
-      <div class="section-index mono">02 / BACKGROUND</div>
-      <div class="background-heading">
-        <p class="kicker">WHERE I'VE BEEN</p>
-        <h2>EDUCATION<br>&amp; <em>EXPERIENCE.</em></h2>
-      </div>
-
-      <div class="background-grid">
-        <div class="bg-col">
-          <p class="bg-col-label mono">EDUCATION</p>
-          <div class="bg-entry">
-            <div class="bg-entry-top">
-              <h3>DAEYANG UNIVERSITY</h3>
-              <span class="mono">2023 — 2027 (EXPECTED)</span>
-            </div>
-            <p class="bg-role">BSc Information &amp; Communication Technology</p>
+        <div class="job">
+          <p class="when">Ongoing</p>
+          <div>
+            <h3>Multimedia Team Member</h3>
+            <p class="org">Daeyang University</p>
+            <p>Capture cultural events, graduations and university functions, with hands-on experience in photography, videography and editing, contributing to content creation and visual storytelling alongside a team.</p>
+          </div>
+        </div>
+        <div class="job">
+          <p class="when">2021</p>
+          <div>
+            <h3>ICT Lab Assistant</h3>
+            <p class="org">Bedir Star International</p>
+            <p>Taught primary school students basic HTML and introductory programming, and helped manage and maintain the computer lab. My first real experience communicating and mentoring around tech.</p>
+          </div>
+        </div>
+        <div class="job">
+          <p class="when">2023 – 2027 (expected)</p>
+          <div>
+            <h3>BSc Information and Communication Technology</h3>
+            <p class="org">Daeyang University</p>
             <p>Specialising in software development. Coursework spans software engineering, database systems, distributed systems, object-oriented programming, web development and mobile application development.</p>
           </div>
         </div>
-
-        <div class="bg-col">
-          <p class="bg-col-label mono">EXPERIENCE</p>
-          <div class="bg-entry">
-            <div class="bg-entry-top">
-              <h3>BEDIR</h3>
-              <span class="mono">2021</span>
-            </div>
-            <p class="bg-role">ICT Lab Assistant</p>
-            <p>Taught primary school students basic HTML and introductory programming concepts, and helped manage and maintain the computer lab. Guided students in practical computer usage and digital literacy — my first real experience communicating and mentoring around tech.</p>
-          </div>
-          <div class="bg-entry">
-            <div class="bg-entry-top">
-              <h3>DAEYANG UNIVERSITY</h3>
-              <span class="mono">ONGOING</span>
-            </div>
-            <p class="bg-role">Multimedia Team Member</p>
-            <p>Capture cultural events, graduations and university functions — hands-on experience in photography, videography and editing, contributing to content creation and visual storytelling alongside a team.</p>
-          </div>
-        </div>
       </div>
-    </section>
+    </div>
+  </section>
 
-    <section id="skills" class="section panel skills-panel">
-      <div class="section-index mono">03 / SKILLS</div>
-      <div class="skills-heading">
-        <p class="kicker">MY TOOLKIT</p>
-        <h2>WHAT I<br><em>WORK WITH.</em></h2>
+  <section id="skills">
+    <div class="wrap">
+      <h2>What I work with</h2>
+      <div class="groups">
+        <div><h3>Backend and data</h3><ul><li>NestJS</li><li>Node.js</li><li>PostgreSQL</li><li>REST APIs</li><li>Docker</li><li>CI</li><li>Supabase</li><li>MySQL</li><li>Firebase</li></ul></div>
+        <div><h3>Languages</h3><ul><li>JavaScript</li><li>Java</li><li>Dart</li><li>PHP</li><li>C</li><li>C++</li></ul></div>
+        <div><h3>Web and mobile</h3><ul><li>HTML and CSS</li><li>Flutter</li><li>Kotlin</li><li>Jetpack Compose</li></ul></div>
+        <div><h3>Tools</h3><ul><li>Git and GitHub</li><li>Postman</li><li>Figma</li></ul></div>
+        <div><h3>Creative</h3><ul><li>Photography</li><li>Photo editing</li><li>Video editing</li><li>Graphic design</li></ul></div>
       </div>
-      <div class="skills-groups">
-        <div class="skill-group">
-          <p class="skill-group-label mono">LANGUAGES</p>
-          <div class="skill-row"><h3>JAVASCRIPT</h3><div class="skill-level" data-level="3"><span></span><span></span><span></span><span></span></div></div>
-          <div class="skill-row"><h3>JAVA</h3><div class="skill-level" data-level="3"><span></span><span></span><span></span><span></span></div></div>
-          <div class="skill-row"><h3>DART</h3><div class="skill-level" data-level="2"><span></span><span></span><span></span><span></span></div></div>
-        </div>
-        <div class="skill-group">
-          <p class="skill-group-label mono">FRAMEWORKS &amp; TOOLS</p>
-          <div class="skill-row"><h3>HTML / CSS</h3><div class="skill-level" data-level="4"><span></span><span></span><span></span><span></span></div></div>
-          <div class="skill-row"><h3>FLUTTER</h3><div class="skill-level" data-level="2"><span></span><span></span><span></span><span></span></div></div>
-          <div class="skill-row"><h3>GIT</h3><div class="skill-level" data-level="3"><span></span><span></span><span></span><span></span></div></div>
-          <div class="skill-row"><h3>FIGMA</h3><div class="skill-level" data-level="2"><span></span><span></span><span></span><span></span></div></div>
-        </div>
-        <div class="skill-group">
-          <p class="skill-group-label mono">DATA &amp; BACKEND</p>
-          <div class="skill-row"><h3>MYSQL</h3><div class="skill-level" data-level="3"><span></span><span></span><span></span><span></span></div></div>
-          <div class="skill-row"><h3>FIREBASE</h3><div class="skill-level" data-level="2"><span></span><span></span><span></span><span></span></div></div>
-        </div>
+    </div>
+  </section>
+
+  <section id="photography" style="background:var(--panel)">
+    <div class="wrap">
+      <h2>Photography</h2>
+      <p class="sub">Flowers, skies and the light between. A few frames from the gallery.</p>
+      <div class="strip">
+        <a href="https://obsoletekaz.github.io/photography/" target="_blank" rel="noopener"><img src="assets/photos/rose.jpg" alt="A pink rose" loading="lazy" width="720" height="480"></a>
+        <a href="https://obsoletekaz.github.io/photography/" target="_blank" rel="noopener"><img src="assets/photos/sunset.jpg" alt="Sunset over rooftops" loading="lazy" width="720" height="480"></a>
+        <a href="https://obsoletekaz.github.io/photography/" target="_blank" rel="noopener"><img src="assets/photos/caladium.jpg" alt="Caladium leaves with pink veins" loading="lazy" width="720" height="480"></a>
+        <a href="https://obsoletekaz.github.io/photography/" target="_blank" rel="noopener"><img src="assets/photos/cream-rose.jpg" alt="A cream rose against a dark background" loading="lazy" width="324" height="720"></a>
+        <a href="https://obsoletekaz.github.io/photography/" target="_blank" rel="noopener"><img src="assets/photos/evening.jpg" alt="Evening sky with silhouetted trees" loading="lazy" width="720" height="480"></a>
+        <a href="https://obsoletekaz.github.io/photography/" target="_blank" rel="noopener"><img src="assets/photos/daisy.jpg" alt="A white daisy" loading="lazy" width="720" height="480"></a>
       </div>
-    </section>
+      <p class="more"><a class="btn ghost" href="https://obsoletekaz.github.io/photography/" target="_blank" rel="noopener">Open the gallery ↗</a></p>
+    </div>
+  </section>
 
-    <section id="projects" class="section panel projects-panel">
-      <div class="section-index mono">04 / PORTFOLIO</div>
-      <div class="projects-heading">
-        <div>
-          <p class="kicker">SELECTED WORK</p>
-          <h2>THINGS I'VE<br><em>BUILT.</em></h2>
-        </div>
-        <p class="project-note">A selection of academic and personal projects. New work will be added as I continue building.</p>
+  <section id="contact" class="contact">
+    <div class="wrap">
+      <h2>Open to internships and collaborations.</h2>
+      <p>If you have a project, a team or an opportunity where I could contribute and keep learning, I'd like to hear about it.</p>
+      <div class="cta">
+        <a class="btn light" href="mailto:gundasean01@gmail.com">gundasean01@gmail.com</a>
+        <a class="btn line" href="https://github.com/obsoletekaz" target="_blank" rel="noopener">GitHub ↗</a>
+        <a class="btn line" href="https://obsoletekaz.github.io/photography/" target="_blank" rel="noopener">Photography ↗</a>
       </div>
+    </div>
+  </section>
+</main>
 
-      <p class="projects-intro">These are a mix of academic, team and personal builds — spanning mobile, desktop, web and embedded systems — where I handled everything from interface design to the underlying logic and data. Use the arrows or swipe to move through them.</p>
-
-      <div class="slider" id="projectSlider">
-        <div class="slider-track">
-          <article class="project">
-            <div class="project-number mono">01</div>
-            <div class="project-info">
-              <p class="project-type">MOBILE APPLICATION</p>
-              <h3>MENTAL HEALTH<br><em>MALAWI</em></h3>
-              <p>A digital health application concept designed to make mental-health information and services easier to access.</p>
-              <div class="tags"><span>FLUTTER</span><span>FIREBASE</span><span>FIGMA</span></div>
-              <p class="role"><b>MY CONTRIBUTION</b> — UI implementation, application development and Firebase integration.</p>
-            </div>
-            <div class="project-visual visual-one"><span>MH</span></div>
-          </article>
-
-          <article class="project">
-            <div class="project-number mono">02</div>
-            <div class="project-info">
-              <p class="project-type">WEB DEVELOPMENT</p>
-              <h3>MENTAL HEALTH<br><em>AWARENESS</em></h3>
-              <p>A full-stack responsive website built ahead of the mobile app, covering mental-health awareness content, self-assessments and user accounts.</p>
-              <div class="tags"><span>HTML</span><span>CSS</span><span>PHP</span><span>MYSQL</span></div>
-              <p class="role"><b>MY CONTRIBUTION</b> — Front-end interface, PHP backend and database integration for content and accounts.</p>
-            </div>
-            <div class="project-visual has-images">
-              <img src="assets/log.jpg" alt="Mental Health Malawi website home page" loading="lazy">
-              <img src="assets/mhm-web-home.jpg" alt="Mental Health Malawi website, register page" loading="lazy">
-            </div>
-          </article>
-
-          <article class="project">
-            <div class="project-number mono">03</div>
-            <div class="project-info">
-              <p class="project-type">MOBILE APPLICATION — TEAM PROJECT</p>
-              <h3>KINETIC</h3>
-              <p>A software-only smart health &amp; fitness app that handles workout tracking, nutrition logging and goal setting entirely on-device, no wearables or cloud required.</p>
-              <div class="tags"><span>KOTLIN</span><span>JETPACK COMPOSE</span><span>ROOM</span><span>MVC</span></div>
-              <p class="role"><b>MY CONTRIBUTION</b> — Owned Goals &amp; Recommendations: goal creation and tracking, the recommendation engine, daily challenges and achievement milestones, on a 5-person team.</p>
-              <p class="project-link"><a href="https://github.com/carlxx0405/Kinetic" target="_blank" rel="noopener">VIEW CODE ↗</a></p>
-            </div>
-            <div class="project-visual screens-grid">
-              <div class="screen-empty mono">SCREEN 1</div>
-              <div class="screen-empty mono">SCREEN 2</div>
-              <div class="screen-empty mono">SCREEN 3</div>
-              <div class="screen-empty mono">SCREEN 4</div>
-            </div>
-          </article>
-
-          <article class="project">
-            <div class="project-number mono">04</div>
-            <div class="project-info">
-              <p class="project-type">DESKTOP APPLICATION</p>
-              <h3>JOBAID</h3>
-              <p>A JavaFX job discovery and management application with database-backed functionality and job-data processing.</p>
-              <div class="tags"><span>JAVA</span><span>JAVAFX</span><span>MYSQL</span><span>JSOUP</span></div>
-              <p class="role"><b>MY CONTRIBUTION</b> — UI, application logic, job-data processing and database integration.</p>
-              <p class="project-link"><a href="https://github.com/ObsoleteKaz/JobAid" target="_blank" rel="noopener">VIEW CODE ↗</a></p>
-            </div>
-            <div class="project-visual screens-grid">
-              <div class="screen-empty mono">SCREEN 1</div>
-              <div class="screen-empty mono">SCREEN 2</div>
-              <div class="screen-empty mono">SCREEN 3</div>
-              <div class="screen-empty mono">SCREEN 4</div>
-            </div>
-          </article>
-
-          <article class="project">
-            <div class="project-number mono">05</div>
-            <div class="project-info">
-              <p class="project-type">EMBEDDED SYSTEMS</p>
-              <h3>WATER LEVEL<br><em>MONITOR</em></h3>
-              <p>An Arduino-based embedded project that senses and reports water levels, a first step into hardware-software integration outside of app development.</p>
-              <div class="tags"><span>ARDUINO</span><span>C++</span><span>EMBEDDED</span></div>
-              <p class="role"><b>MY CONTRIBUTION</b> — Sensor circuit and firmware logic for level detection and readout.</p>
-              <p class="project-link"><a href="https://github.com/ObsoleteKaz/WaterlevelMonitor" target="_blank" rel="noopener">VIEW CODE ↗</a></p>
-            </div>
-            <div class="project-visual screens-grid">
-              <div class="screen-empty mono">SCREEN 1</div>
-              <div class="screen-empty mono">SCREEN 2</div>
-              <div class="screen-empty mono">SCREEN 3</div>
-              <div class="screen-empty mono">SCREEN 4</div>
-            </div>
-          </article>
-
-          <article class="project">
-            <div class="project-number mono">06</div>
-            <div class="project-info">
-              <p class="project-type">WEB DEVELOPMENT</p>
-              <h3>THIS<br><em>PORTFOLIO</em></h3>
-              <p>A responsive personal portfolio designed and developed from scratch to demonstrate practical web-development skills.</p>
-              <div class="tags"><span>HTML</span><span>CSS</span><span>JAVASCRIPT</span></div>
-              <p class="role"><b>MY CONTRIBUTION</b> — Independent design, development, responsive layout and interactions.</p>
-            </div>
-            <div class="project-visual visual-three"><span>SG<span>.</span></span></div>
-          </article>
-
-          <article class="project">
-            <div class="project-number mono">07</div>
-            <div class="project-info">
-              <p class="project-type">WEB DEVELOPMENT</p>
-              <h3>YOU'RE NOT<br><em>ALONE</em></h3>
-              <p>A multi-page mental-health awareness site built for Suicide Prevention Awareness Month, covering the signs to look for, what to do if it's you, how to help someone else, and a resources page with crisis lines by country.</p>
-              <div class="tags"><span>HTML</span><span>CSS</span><span>JAVASCRIPT</span></div>
-              <p class="role"><b>MY CONTRIBUTION</b> — Independent design, content and development across all pages.</p>
-              <p class="project-link"><a href="https://obsoletekaz.github.io/spa.github.io/" target="_blank" rel="noopener">VIEW SITE ↗</a></p>
-            </div>
-            <div class="project-visual screens-grid">
-              <img src="assets/spa-home.png" alt="You're Not Alone site, home page" loading="lazy">
-              <img src="assets/spa-signs.png" alt="You're Not Alone site, The Signs page" loading="lazy">
-              <img src="assets/spa-help.png" alt="You're Not Alone site, How to Help page" loading="lazy">
-              <img src="assets/spa-myths.png" alt="You're Not Alone site, Myths &amp; Facts page" loading="lazy">
-            </div>
-          </article>
-
-           <article class="project">
-            <div class="project-number mono">08</div>
-            <div class="project-info">
-              <p class="project-type">WEB DEVELOPMENT — PHOTOGRAPHY</p>
-              <h3>PHOTOGRAPHY<br><em>SITE</em></h3>
-              <p>A dark, photo-first gallery for my own photography: a masonry grid that keeps every photo's proportions, and a full-screen viewer whose corner mark adapts to the colour of the image behind it.</p>
-              <div class="tags"><span>HTML</span><span>CSS</span><span>JAVASCRIPT</span></div>
-              <p class="role"><b>MY CONTRIBUTION</b> — Concept, design direction, photo editing and deployment on GitHub Pages. Built with AI-assisted development.</p>
-              <p class="project-link"><a href="https://obsoletekaz.github.io/photography/" target="_blank" rel="noopener">VIEW SITE ↗</a></p>
-            </div>
-            <div class="project-visual screens-grid">
-              <img src="assets/photo-grid.jpg" alt="Photography site, gallery grid" loading="lazy">
-              <img src="assets/photo-more.jpg" alt="Photography site, more of the gallery" loading="lazy">
-              <img src="assets/photo-viewer.jpg" alt="Photography site, full-screen viewer with corner mark" loading="lazy">
-              <img src="assets/photo-mobile.jpg" alt="Photography site on a phone" loading="lazy">
-            </div>
-          </article>
-        </div>
-
-        <div class="slider-controls">
-          <button class="slider-arrow" id="sliderPrev" aria-label="Previous project">←</button>
-          <div class="slider-dots" id="sliderDots"></div>
-          <button class="slider-arrow" id="sliderNext" aria-label="Next project">→</button>
-        </div>
-      </div>
-    </section>
-
-    <section class="statement panel">
-      <p class="mono">05 / APPROACH</p>
-      <h2>BUILD.<br>LEARN.<br><em>IMPROVE.</em></h2>
-      <p class="statement-copy">Good software isn't only about writing code. It's about understanding the problem, creating something useful and being willing to improve it.</p>
-    </section>
-
-    <section id="contact" class="section contact panel">
-      <div class="section-index mono">06 / CONTACT</div>
-      <div class="contact-inner">
-        <p class="kicker">HAVE A PROJECT OR OPPORTUNITY?</p>
-        <h2>LET'S<br><em>TALK.</em></h2>
-        <p class="contact-copy">I'm open to internship opportunities, collaborative projects and conversations about software and web development.</p>
-        <div class="contact-links">
-          <a href="mailto:gundasean01@gmail.com"><span class="mono">EMAIL</span>gundasean01@gmail.com ↗</a>
-          <a href="https://github.com/obsoletekaz" target="_blank" rel="noopener"><span class="mono">GITHUB</span>obsoletekaz ↗</a>
-          <a href="https://obsoletekaz.github.io/photography/" target="_blank" rel="noopener"><span class="mono">PHOTOS</span>obsoletekaz.github.io/photography ↗</a>
-         </div>
-        </div>
-      </div>
-    </section>
-  </main>
-
-  <footer class="footer">
-    <span>© <span id="year"></span> SEAN GUNDA</span>
-    <span class="mono">DESIGNED &amp; DEVELOPED WITH HTML / CSS / JS</span>
-  </footer>
-
-  <script src="script.js"></script>
+<footer class="foot">
+  <div class="wrap"><span>© 2026 Sean Gunda</span><span>Backend developer and photographer</span></div>
+</footer>
 </body>
 </html>
